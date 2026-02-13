@@ -1,0 +1,9 @@
+data/raw/*
+data/processed/*
+models/*.pkl
+models/*.joblib
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
